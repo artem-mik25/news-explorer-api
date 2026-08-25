@@ -40,4 +40,4 @@ Requires MongoDB running locally (`mongodb://localhost:27017/newsexplorer_db`).
 
 The server address and JWT secret are taken from environment variables (`.env`, not committed). In development, the code runs without a `.env` file using safe defaults.
 
-API deployed at: _link coming after deployment_
+API deployed at: https://artemmik25.mooo.com/api
